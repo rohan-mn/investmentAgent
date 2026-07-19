@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=75", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "investment-risk-advisor"
+version = "3.0.0"
+description = "Deterministic fund Risk Engine with Hermes Advisor and Bias Review agents."
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115,<1",
+  "uvicorn[standard]>=0.34,<1",
+  "httpx>=0.28,<1",
+  "requests>=2.32,<3",
+  "certifi>=2025.1",
+  "numpy>=2.0,<3",
+  "pandas>=2.2,<3",
+  "pydantic>=2.11,<3",
+  "pydantic-settings>=2.9,<3",
+  "google-genai>=1.0,<2",
+  "PyYAML>=6,<7",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8,<10",
+  "pytest-asyncio>=0.25,<1",
+]
+
+[project.scripts]
+council-risk = "investment_risk_advisor.risk_engine.cli:main"
+council-advisor = "investment_risk_advisor.advisor.cli:main"
+council-risk-api = "investment_risk_advisor.api:main"
+council-hermes = "investment_risk_advisor.hermes_cli:main"
+council-debate = "investment_risk_advisor.debate.cli:main"
+council-workflow = "investment_risk_advisor.workflow_cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+asyncio_mode = "auto"

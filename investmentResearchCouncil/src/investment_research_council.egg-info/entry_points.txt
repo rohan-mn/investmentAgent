@@ -1,0 +1,2 @@
+[console_scripts]
+council-news = investment_research_council.news_finder.cli:main

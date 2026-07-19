@@ -1,0 +1,7 @@
+[console_scripts]
+council-advisor = investment_risk_advisor.advisor.cli:main
+council-debate = investment_risk_advisor.debate.cli:main
+council-hermes = investment_risk_advisor.hermes_cli:main
+council-risk = investment_risk_advisor.risk_engine.cli:main
+council-risk-api = investment_risk_advisor.api:main
+council-workflow = investment_risk_advisor.workflow_cli:main

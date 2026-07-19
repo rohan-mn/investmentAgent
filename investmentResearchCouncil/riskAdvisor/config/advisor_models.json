@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "allowed_gemini_models": [
+    "gemini-3.1-flash-lite",
+    "gemini-3.5-flash",
+    "gemini-3-flash-preview",
+    "gemini-2.5-flash"
+  ],
+  "policy": "Gemini models are explicit allow-listed. The workflow uses a bounded cross-provider chain with no same-model retry. Every attempted provider request counts against the local daily budget."
+}

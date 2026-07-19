@@ -1,0 +1,182 @@
+{
+  "version": 1,
+  "risk_levels": [
+    {
+      "minimum": 0,
+      "name": "low"
+    },
+    {
+      "minimum": 20,
+      "name": "moderate"
+    },
+    {
+      "minimum": 40,
+      "name": "high"
+    },
+    {
+      "minimum": 60,
+      "name": "very_high"
+    },
+    {
+      "minimum": 80,
+      "name": "extreme"
+    }
+  ],
+  "metric_scales": {
+    "annualized_volatility": {
+      "low": 0.04,
+      "high": 0.45
+    },
+    "max_drawdown_loss": {
+      "low": 0.03,
+      "high": 0.65
+    },
+    "cvar_95_loss": {
+      "low": 0.006,
+      "high": 0.08
+    },
+    "downside_deviation": {
+      "low": 0.025,
+      "high": 0.35
+    },
+    "ulcer_index": {
+      "low": 0.015,
+      "high": 0.35
+    },
+    "tail_shape": {
+      "low": 0.0,
+      "high": 4.0
+    },
+    "data_quality_penalty": {
+      "low": 0.0,
+      "high": 1.0
+    }
+  },
+  "component_weights": {
+    "annualized_volatility": 0.23,
+    "max_drawdown": 0.23,
+    "cvar_95": 0.16,
+    "downside_deviation": 0.14,
+    "ulcer_index": 0.1,
+    "tail_shape": 0.07,
+    "data_quality": 0.07
+  },
+  "risk_classes": {
+    "broad_equity": {
+      "structural_floor": 18,
+      "structural_addition": 2,
+      "flags": [
+        "equity_market_risk"
+      ]
+    },
+    "active_equity": {
+      "structural_floor": 22,
+      "structural_addition": 4,
+      "flags": [
+        "equity_market_risk",
+        "manager_and_style_drift_risk"
+      ]
+    },
+    "smallcap_equity": {
+      "structural_floor": 32,
+      "structural_addition": 9,
+      "flags": [
+        "small_cap_risk",
+        "liquidity_risk",
+        "equity_market_risk"
+      ]
+    },
+    "sector_equity": {
+      "structural_floor": 35,
+      "structural_addition": 12,
+      "flags": [
+        "sector_concentration_risk",
+        "equity_market_risk"
+      ]
+    },
+    "international_equity": {
+      "structural_floor": 24,
+      "structural_addition": 5,
+      "flags": [
+        "equity_market_risk",
+        "currency_and_country_risk"
+      ]
+    },
+    "concentrated_international_equity": {
+      "structural_floor": 36,
+      "structural_addition": 11,
+      "flags": [
+        "concentration_risk",
+        "currency_and_country_risk",
+        "equity_market_risk"
+      ]
+    },
+    "crypto": {
+      "structural_floor": 65,
+      "structural_addition": 24,
+      "flags": [
+        "extreme_volatility_risk",
+        "regulatory_risk",
+        "product_structure_risk"
+      ]
+    },
+    "gold": {
+      "structural_floor": 20,
+      "structural_addition": 3,
+      "flags": [
+        "commodity_price_risk",
+        "tracking_and_product_risk"
+      ]
+    },
+    "silver": {
+      "structural_floor": 30,
+      "structural_addition": 8,
+      "flags": [
+        "commodity_price_risk",
+        "industrial_demand_risk",
+        "tracking_and_product_risk"
+      ]
+    },
+    "liquid_debt": {
+      "structural_floor": 10,
+      "structural_addition": 1,
+      "flags": [
+        "credit_liquidity_and_duration_not_fully_measured"
+      ]
+    },
+    "bond_unconfigured": {
+      "structural_floor": 25,
+      "structural_addition": 5,
+      "flags": [
+        "coupon_and_maturity_not_in_price_series",
+        "tranche_not_configured"
+      ]
+    },
+    "unknown": {
+      "structural_floor": 25,
+      "structural_addition": 5,
+      "flags": [
+        "unclassified_product_risk"
+      ]
+    }
+  },
+  "category_default_risk_class": {
+    "direct_us_etf": "broad_equity",
+    "india_equity_index": "broad_equity",
+    "india_equity_active": "active_equity",
+    "india_international": "international_equity",
+    "gold_commodities": "gold",
+    "liquid_debt": "liquid_debt"
+  },
+  "fund_risk_class_overrides": {
+    "qqq": "concentrated_international_equity",
+    "smh": "sector_equity",
+    "ibit": "crypto",
+    "fbtc": "crypto",
+    "motilal-nifty-smallcap-250": "smallcap_equity",
+    "mon100": "concentrated_international_equity",
+    "mafang": "concentrated_international_equity",
+    "hdfc-silver-etf": "silver",
+    "sgb-selected-tranche": "bond_unconfigured"
+  }
+}

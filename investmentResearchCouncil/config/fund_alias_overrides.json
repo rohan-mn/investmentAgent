@@ -1,0 +1,76 @@
+{
+  "qqq": {
+    "aliases": [
+      "Invesco QQQ Trust",
+      "QQQ ETF"
+    ],
+    "extra_queries": [
+      "Nasdaq-100 index rebalance methodology"
+    ]
+  },
+  "voo": {
+    "aliases": [
+      "VOO ETF"
+    ]
+  },
+  "ivv": {
+    "aliases": [
+      "IVV ETF"
+    ]
+  },
+  "spy": {
+    "aliases": [
+      "SPY ETF"
+    ]
+  },
+  "smh": {
+    "aliases": [
+      "SMH ETF"
+    ],
+    "extra_queries": [
+      "semiconductor ETF concentration risk"
+    ]
+  },
+  "ibit": {
+    "aliases": [
+      "IBIT ETF",
+      "BlackRock Bitcoin ETF"
+    ]
+  },
+  "fbtc": {
+    "aliases": [
+      "FBTC ETF",
+      "Fidelity Bitcoin ETF"
+    ]
+  },
+  "bankbees": {
+    "aliases": [
+      "BANKBEES",
+      "Nifty Bank ETF"
+    ]
+  },
+  "mon100": {
+    "aliases": [
+      "MON100",
+      "Motilal Oswal NASDAQ 100 ETF"
+    ]
+  },
+  "mafang": {
+    "aliases": [
+      "MAFANG",
+      "NYSE FANG+ ETF"
+    ]
+  },
+  "goldbees": {
+    "aliases": [
+      "GOLDBEES",
+      "Gold BeES"
+    ]
+  },
+  "hdfc-silver-etf": {
+    "aliases": [
+      "HDFCSILVER",
+      "HDFC Silver ETF"
+    ]
+  }
+}

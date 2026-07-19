@@ -1,0 +1,352 @@
+{
+  "default_topic_keywords": [
+    "mutual fund",
+    "exchange traded fund",
+    "exchange-traded fund",
+    "etf",
+    "index fund",
+    "index methodology",
+    "index rebalance",
+    "index reconstitution",
+    "benchmark",
+    "passive fund",
+    "tracking error",
+    "tracking difference",
+    "expense ratio",
+    "total expense ratio",
+    "liquidity",
+    "redemption",
+    "fund merger",
+    "scheme merger",
+    "overseas investment",
+    "foreign investment",
+    "gold",
+    "silver",
+    "sovereign gold bond",
+    "interest rate",
+    "repo rate",
+    "monetary policy",
+    "inflation",
+    "currency",
+    "nasdaq-100",
+    "s&p 500",
+    "nifty",
+    "bitcoin",
+    "crypto asset",
+    "semiconductor"
+  ],
+  "domains": {
+    "sebi.gov.in": 1,
+    "rbi.org.in": 1,
+    "amfiindia.com": 1,
+    "nseindia.com": 1,
+    "bseindia.com": 1,
+    "niftyindices.com": 1,
+    "nasdaq.com": 1,
+    "spglobal.com": 1,
+    "vanguard.com": 1,
+    "ishares.com": 1,
+    "invesco.com": 1,
+    "reuters.com": 2
+  },
+  "rss_feeds": [
+    {
+      "name": "SEBI Official RSS",
+      "url": "https://www.sebi.gov.in/sebirss.xml",
+      "domain": "sebi.gov.in",
+      "tier": 1,
+      "enabled": true,
+      "keep_all_entries": false,
+      "max_items": 50,
+      "topic_keywords": [
+        "mutual fund",
+        "etf",
+        "index",
+        "investment adviser",
+        "overseas investment",
+        "liquidity",
+        "redemption"
+      ]
+    },
+    {
+      "name": "AMFI New Fund Offers",
+      "url": "https://portal.amfiindia.com/rssNAV.aspx?nfo=y",
+      "domain": "portal.amfiindia.com",
+      "tier": 1,
+      "enabled": false,
+      "keep_all_entries": true,
+      "max_items": 50,
+      "topic_keywords": [
+        "new fund offer",
+        "nfo",
+        "scheme"
+      ]
+    },
+    {
+    "name": "RBI Press Releases",
+    "url": "https://rbi.org.in/pressreleases_rss.xml",
+    "domain": "rbi.org.in",
+    "tier": 1,
+    "enabled": true,
+    "keep_all_entries": false,
+    "max_items": 50,
+    "topic_keywords": [
+      "monetary policy",
+      "repo rate",
+      "liquidity",
+      "inflation",
+      "foreign exchange",
+      "currency",
+      "sovereign gold bond",
+      "mutual fund",
+      "investment",
+      "gold"
+    ]
+  },
+  {
+    "name": "RBI Notifications",
+    "url": "https://rbi.org.in/notifications_rss.xml",
+    "domain": "rbi.org.in",
+    "tier": 1,
+    "enabled": true,
+    "keep_all_entries": false,
+    "max_items": 50,
+    "topic_keywords": [
+      "mutual fund",
+      "investment",
+      "foreign exchange",
+      "overseas investment",
+      "liquidity",
+      "gold",
+      "currency"
+    ]
+  }
+  ],
+  "listing_pages": [
+    {
+      "name": "RBI Press Releases",
+      "url": "https://www.rbi.org.in/commonperson/english/scripts/PressReleases.aspx",
+      "domain": "rbi.org.in",
+      "tier": 1,
+      "enabled": false,
+      "max_links": 35,
+      "topic_keywords": [
+        "monetary policy",
+        "repo rate",
+        "inflation",
+        "liquidity",
+        "foreign exchange",
+        "sovereign gold bond"
+      ],
+      "exclude_url_patterns": [
+        "javascript:",
+        "mailto:"
+      ]
+    },
+    {
+      "name": "RBI Notifications",
+      "url": "https://www.rbi.org.in/commonperson/english/Scripts/Notification.aspx",
+      "domain": "rbi.org.in",
+      "tier": 1,
+      "enabled": false,
+      "max_links": 25,
+      "topic_keywords": [
+        "monetary policy",
+        "liquidity",
+        "foreign exchange",
+        "gold",
+        "investment"
+      ],
+      "exclude_url_patterns": [
+        "javascript:",
+        "mailto:"
+      ]
+    },
+    {
+      "name": "AMFI Circulars",
+      "url": "https://www.amfiindia.com/circulars",
+      "domain": "amfiindia.com",
+      "tier": 1,
+      "enabled": true,
+      "max_links": 35,
+      "topic_keywords": [
+        "mutual fund",
+        "benchmark",
+        "liquidity",
+        "valuation",
+        "redemption",
+        "overseas"
+      ]
+    },
+    {
+      "name": "AMFI Press Releases",
+      "url": "https://www.amfiindia.com/media/press-release",
+      "domain": "amfiindia.com",
+      "tier": 1,
+      "enabled": true,
+      "max_links": 25,
+      "topic_keywords": [
+        "mutual fund",
+        "industry",
+        "investment",
+        "overseas"
+      ]
+    },
+    {
+      "name": "NSE Circulars",
+      "url": "https://www.nseindia.com/resources/exchange-communication-circulars",
+      "domain": "nseindia.com",
+      "tier": 1,
+      "enabled": true,
+      "max_links": 35,
+      "topic_keywords": [
+        "etf",
+        "mutual fund",
+        "index",
+        "securities",
+        "trading",
+        "circular"
+      ]
+    },
+    {
+      "name": "NSE Press Releases",
+      "url": "https://www.nseindia.com/resources/exchange-communication-press-releases",
+      "domain": "nseindia.com",
+      "tier": 1,
+      "enabled": true,
+      "max_links": 25,
+      "topic_keywords": [
+        "etf",
+        "mutual fund",
+        "index",
+        "market"
+      ]
+    },
+    {
+      "name": "BSE Notices and Circulars",
+      "url": "https://www.bseindia.com/markets/MarketInfo/NoticesCirculars?id=0",
+      "domain": "bseindia.com",
+      "tier": 1,
+      "enabled": true,
+      "max_links": 35,
+      "topic_keywords": [
+        "etf",
+        "mutual fund",
+        "index",
+        "securities",
+        "notice",
+        "circular"
+      ]
+    },
+    {
+      "name": "Nifty Indices Press Releases",
+      "url": "https://www.niftyindices.com/press-release",
+      "domain": "niftyindices.com",
+      "tier": 1,
+      "enabled": true,
+      "max_links": 50,
+      "topic_keywords": [
+        "nifty",
+        "index",
+        "replacement",
+        "reconstitution",
+        "methodology",
+        "corporate action"
+      ]
+    },
+    {
+      "name": "Nasdaq Newsroom",
+      "url": "https://www.nasdaq.com/newsroom",
+      "domain": "nasdaq.com",
+      "tier": 1,
+      "enabled": true,
+      "max_links": 35,
+      "topic_keywords": [
+        "nasdaq-100",
+        "index",
+        "etf",
+        "market",
+        "digital assets"
+      ]
+    },
+    {
+      "name": "S&P Dow Jones Indices Announcements",
+      "url": "https://www.spglobal.com/spdji/en/media-center/news-announcements/",
+      "domain": "spglobal.com",
+      "tier": 1,
+      "enabled": true,
+      "max_links": 50,
+      "topic_keywords": [
+        "s&p 500",
+        "index",
+        "announcement",
+        "consultation",
+        "methodology",
+        "reconstitution",
+        "decommission"
+      ]
+    },
+    {
+      "name": "Vanguard Pressroom",
+      "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/who-we-are/pressroom/index.html",
+      "domain": "vanguard.com",
+      "tier": 1,
+      "enabled": true,
+      "max_links": 30,
+      "topic_keywords": [
+        "vanguard",
+        "voo",
+        "etf",
+        "index fund",
+        "expense ratio"
+      ]
+    },
+    {
+      "name": "iShares Press Releases",
+      "url": "https://www.ishares.com/us/library/press-releases",
+      "domain": "ishares.com",
+      "tier": 1,
+      "enabled": true,
+      "max_links": 30,
+      "topic_keywords": [
+        "ishares",
+        "ivv",
+        "ibit",
+        "etf",
+        "expense ratio"
+      ]
+    },
+    {
+      "name": "Invesco Press Releases",
+      "url": "https://www.invesco.com/corporate/en/news-and-insights/press-releases.html",
+      "domain": "invesco.com",
+      "tier": 1,
+      "enabled": true,
+      "max_links": 30,
+      "topic_keywords": [
+        "invesco",
+        "qqq",
+        "etf",
+        "index"
+      ]
+    },
+    {
+      "name": "Reuters Markets",
+      "url": "https://www.reuters.com/markets/",
+      "domain": "reuters.com",
+      "tier": 2,
+      "enabled": false,
+      "max_links": 40,
+      "topic_keywords": [
+        "etf",
+        "mutual fund",
+        "index",
+        "interest rates",
+        "gold",
+        "silver",
+        "bitcoin",
+        "semiconductor"
+      ]
+    }
+  ]
+}

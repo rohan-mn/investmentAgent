@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "proxies": {
+    "voo": {
+      "fund_id": "spy",
+      "quality": "strong",
+      "reason": "Both track the S&P 500."
+    },
+    "ivv": {
+      "fund_id": "spy",
+      "quality": "strong",
+      "reason": "Both track the S&P 500."
+    },
+    "mon100": {
+      "fund_id": "qqq",
+      "quality": "moderate",
+      "reason": "Both provide Nasdaq-100 exposure but differ in domicile, costs and market hours."
+    },
+    "motilal-sp500-index": {
+      "fund_id": "spy",
+      "quality": "moderate",
+      "reason": "Both provide S&P 500 exposure but differ in structure, tracking and taxation."
+    },
+    "sbi-gold-fund": {
+      "fund_id": "goldbees",
+      "quality": "moderate",
+      "reason": "The fund of funds primarily represents domestic gold exposure through an ETF structure."
+    },
+    "navi-us-total-market-fof": {
+      "fund_id": "spy",
+      "quality": "weak",
+      "reason": "S&P 500 is only an imperfect proxy for the broader US total market."
+    },
+    "icici-prudential-liquid": {
+      "fund_id": "hdfc-liquid",
+      "quality": "peer_proxy",
+      "reason": "Peer comparison only; this is not the exact benchmark."
+    },
+    "aditya-birla-sun-life-liquid": {
+      "fund_id": "hdfc-liquid",
+      "quality": "peer_proxy",
+      "reason": "Peer comparison only; this is not the exact benchmark."
+    }
+  }
+}

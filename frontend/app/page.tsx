@@ -1,5 +1,11 @@
-import { FundDashboard } from "@/components/FundDashboard";
+import { CouncilLauncher } from '@/components/CouncilLauncher';
+import { FundDashboard } from '@/components/FundDashboard';
 
-export default function HomePage() {
-  return <FundDashboard />;
+export default function Home() {
+  return (
+    <>
+      <FundDashboard />
+      <CouncilLauncher />
+    </>
+  );
 }

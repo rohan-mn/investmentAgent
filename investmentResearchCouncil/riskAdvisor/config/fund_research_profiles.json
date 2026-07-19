@@ -1,0 +1,235 @@
+{
+  "version": 1,
+  "profiles": {
+    "qqq": {
+      "objective": "Track the Nasdaq-100 through a US-listed ETF.",
+      "role": "concentrated growth satellite",
+      "primary_exposure": "Large US non-financial growth companies, with heavy technology exposure.",
+      "key_tradeoffs": [
+        "Higher concentration than a broad US market fund.",
+        "USD exposure for an INR-based investor."
+      ],
+      "scenario_use": "Long-horizon investor deliberately seeking a growth tilt after establishing a diversified core."
+    },
+    "voo": {
+      "objective": "Track the S&P 500 through a low-cost US-listed ETF.",
+      "role": "broad US equity core",
+      "primary_exposure": "Large US companies across sectors.",
+      "key_tradeoffs": [
+        "US and USD concentration.",
+        "Overlaps strongly with IVV and SPY."
+      ],
+      "scenario_use": "Long-horizon investor seeking one simple broad US equity holding rather than several near-duplicates."
+    },
+    "ivv": {
+      "objective": "Track the S&P 500 through a US-listed ETF.",
+      "role": "broad US equity core",
+      "primary_exposure": "Large US companies across sectors.",
+      "key_tradeoffs": [
+        "US and USD concentration.",
+        "Overlaps strongly with VOO and SPY."
+      ],
+      "scenario_use": "Long-horizon investor choosing a single broad US index vehicle after comparing costs and access."
+    },
+    "spy": {
+      "objective": "Track the S&P 500 through a highly traded US-listed ETF.",
+      "role": "broad US equity core or trading vehicle",
+      "primary_exposure": "Large US companies across sectors.",
+      "key_tradeoffs": [
+        "Usually selected for liquidity rather than long-term cost leadership.",
+        "Overlaps strongly with VOO and IVV."
+      ],
+      "scenario_use": "Investor who values very high trading liquidity, while still comparing long-term costs."
+    },
+    "smh": {
+      "objective": "Provide concentrated exposure to the semiconductor industry.",
+      "role": "high-risk sector satellite",
+      "primary_exposure": "Global semiconductor manufacturers and equipment companies.",
+      "key_tradeoffs": [
+        "High sector concentration.",
+        "Cyclical earnings and valuation risk."
+      ],
+      "scenario_use": "Experienced long-horizon investor using a small thematic satellite rather than a portfolio core."
+    },
+    "ibit": {
+      "objective": "Provide exchange-traded exposure to Bitcoin.",
+      "role": "speculative alternative-asset satellite",
+      "primary_exposure": "Bitcoin price through a trust/ETF wrapper.",
+      "key_tradeoffs": [
+        "Extreme drawdowns and volatility.",
+        "Custody, regulation, premium/discount and product-structure risks."
+      ],
+      "scenario_use": "Investor who can tolerate a near-total temporary loss and treats the position as speculative."
+    },
+    "fbtc": {
+      "objective": "Provide exchange-traded exposure to Bitcoin.",
+      "role": "speculative alternative-asset satellite",
+      "primary_exposure": "Bitcoin price through a fund wrapper.",
+      "key_tradeoffs": [
+        "Extreme drawdowns and volatility.",
+        "Custody, regulation and product-structure risks."
+      ],
+      "scenario_use": "Investor comparing Bitcoin wrappers and deliberately avoiding duplicate crypto exposure."
+    },
+    "motilal-nifty-smallcap-250": {
+      "objective": "Track the Nifty Smallcap 250 index.",
+      "role": "high-risk Indian small-cap satellite",
+      "primary_exposure": "Indian small-cap equities.",
+      "key_tradeoffs": [
+        "Large drawdowns, liquidity sensitivity and long recovery periods.",
+        "Not a substitute for a broad-market core."
+      ],
+      "scenario_use": "Investor with a long horizon and high drawdown tolerance adding a measured small-cap tilt."
+    },
+    "hdfc-silver-etf": {
+      "objective": "Track domestic silver prices through an ETF.",
+      "role": "commodity satellite",
+      "primary_exposure": "Silver, affected by both investment demand and industrial demand.",
+      "key_tradeoffs": [
+        "High commodity volatility.",
+        "Tracking, liquidity and taxation require review."
+      ],
+      "scenario_use": "Investor seeking a deliberate commodity allocation and accepting greater volatility than gold."
+    },
+    "motilal-sp500-index": {
+      "objective": "Provide India-domiciled exposure to the S&P 500.",
+      "role": "broad US equity core for an Indian wrapper preference",
+      "primary_exposure": "Large US companies, with INR-facing fund structure.",
+      "key_tradeoffs": [
+        "Fund implementation, overseas limits, tracking and taxation may differ from US ETFs.",
+        "USD economic exposure remains."
+      ],
+      "scenario_use": "Indian investor preferring a domestic mutual-fund route to broad US equities."
+    },
+    "navi-us-total-market-fof": {
+      "objective": "Provide India-domiciled exposure to the broad US equity market.",
+      "role": "broad US equity core",
+      "primary_exposure": "Large, mid and small US companies through a fund-of-funds structure.",
+      "key_tradeoffs": [
+        "Underlying-fund and wrapper costs.",
+        "Overseas investment limits and tracking need review."
+      ],
+      "scenario_use": "Investor preferring broader US coverage than the S&P 500 through an Indian fund wrapper."
+    },
+    "parag-parikh-flexi-cap": {
+      "objective": "Actively allocate across Indian equities with permitted international exposure.",
+      "role": "diversified active-equity core candidate",
+      "primary_exposure": "Indian equities with an active value-conscious style and possible overseas holdings.",
+      "key_tradeoffs": [
+        "Manager and style risk.",
+        "Portfolio concentration and overseas allocation can change."
+      ],
+      "scenario_use": "Long-horizon investor comfortable with active management and periods of underperformance."
+    },
+    "quant-active": {
+      "objective": "Actively allocate across Indian market capitalisations.",
+      "role": "active-equity satellite or core candidate after due diligence",
+      "primary_exposure": "Indian equities under an active, potentially high-turnover process.",
+      "key_tradeoffs": [
+        "Manager/process and turnover risk.",
+        "Historical outperformance may not persist."
+      ],
+      "scenario_use": "Investor willing to monitor active-manager consistency rather than select only on past returns."
+    },
+    "zerodha-nifty-largemidcap-250": {
+      "objective": "Track a combined Indian large- and mid-cap index.",
+      "role": "Indian equity core with mid-cap tilt",
+      "primary_exposure": "Nifty 100 and Nifty Midcap 150 constituents through a rules-based index.",
+      "key_tradeoffs": [
+        "More volatility than a pure large-cap index.",
+        "Can overlap with separate Nifty 50 and mid-cap holdings."
+      ],
+      "scenario_use": "Investor seeking one rules-based large-plus-mid exposure instead of stacking overlapping index funds."
+    },
+    "uti-nifty-50-index": {
+      "objective": "Track the Nifty 50 index.",
+      "role": "Indian large-cap equity core",
+      "primary_exposure": "Fifty large Indian companies.",
+      "key_tradeoffs": [
+        "Concentrated in Indian large caps and index sector weights.",
+        "Tracking difference and cost still matter."
+      ],
+      "scenario_use": "Long-horizon investor wanting a simple domestic equity core."
+    },
+    "mafang": {
+      "objective": "Provide India-listed exposure to a concentrated basket of major US growth companies.",
+      "role": "concentrated international thematic satellite",
+      "primary_exposure": "Large US technology and consumer-platform companies.",
+      "key_tradeoffs": [
+        "Very high company and sector concentration.",
+        "Currency and international-product risks."
+      ],
+      "scenario_use": "Investor who already has a diversified core and deliberately wants a small mega-cap growth tilt."
+    },
+    "mon100": {
+      "objective": "Provide India-listed exposure to the Nasdaq-100.",
+      "role": "concentrated international growth satellite",
+      "primary_exposure": "Nasdaq-100 companies through an Indian ETF wrapper.",
+      "key_tradeoffs": [
+        "Technology/growth concentration.",
+        "Domestic ETF liquidity, tracking and currency effects."
+      ],
+      "scenario_use": "Indian investor preferring a domestic exchange route to Nasdaq-100 exposure."
+    },
+    "goldbees": {
+      "objective": "Track domestic gold prices through an ETF.",
+      "role": "gold diversifier or hedge satellite",
+      "primary_exposure": "Gold price in INR.",
+      "key_tradeoffs": [
+        "No business earnings or cash flows.",
+        "Tracking, storage costs and taxation affect realised outcomes."
+      ],
+      "scenario_use": "Investor seeking a non-equity diversifier rather than a return-maximising core fund."
+    },
+    "sbi-gold-fund": {
+      "objective": "Provide gold exposure through a fund-of-funds structure.",
+      "role": "gold diversifier for mutual-fund access",
+      "primary_exposure": "Domestic gold ETF exposure through an additional fund wrapper.",
+      "key_tradeoffs": [
+        "Layered costs versus direct ETF ownership.",
+        "No business earnings or cash flows."
+      ],
+      "scenario_use": "Investor valuing mutual-fund convenience enough to justify comparing the extra cost layer."
+    },
+    "hdfc-liquid": {
+      "objective": "Seek capital preservation and liquidity through short-maturity debt instruments.",
+      "role": "cash-management or short-horizon parking",
+      "primary_exposure": "Money-market and very short-duration debt securities.",
+      "key_tradeoffs": [
+        "Credit, liquidity and mark-to-market risk are not fully visible in smooth NAV history.",
+        "Not designed for long-term equity-like growth."
+      ],
+      "scenario_use": "Investor parking near-term money while preserving access, after reviewing portfolio credit quality."
+    },
+    "icici-prudential-liquid": {
+      "objective": "Seek capital preservation and liquidity through short-maturity debt instruments.",
+      "role": "cash-management or short-horizon parking",
+      "primary_exposure": "Money-market and very short-duration debt securities.",
+      "key_tradeoffs": [
+        "Credit and liquidity risk require portfolio-level review.",
+        "Highly redundant with other liquid funds."
+      ],
+      "scenario_use": "Investor comparing one liquid fund for operational convenience, credit quality and cost."
+    },
+    "aditya-birla-sun-life-liquid": {
+      "objective": "Seek capital preservation and liquidity through short-maturity debt instruments.",
+      "role": "cash-management or short-horizon parking",
+      "primary_exposure": "Money-market and very short-duration debt securities.",
+      "key_tradeoffs": [
+        "Credit and liquidity risk require portfolio-level review.",
+        "Highly redundant with other liquid funds."
+      ],
+      "scenario_use": "Investor selecting one liquid fund rather than holding several near-identical products."
+    },
+    "sgb-selected-tranche": {
+      "objective": "Hold a specific Sovereign Gold Bond tranche with gold-linked redemption and coupon terms.",
+      "role": "gold exposure with bond-specific cash flows",
+      "primary_exposure": "Gold price plus tranche-specific coupon and maturity features.",
+      "key_tradeoffs": [
+        "Correct tranche, maturity, liquidity and tax treatment are essential.",
+        "Price history alone can misstate return because coupon and redemption terms matter."
+      ],
+      "scenario_use": "Investor able to identify and hold the exact tranche with an appropriate maturity horizon."
+    }
+  }
+}
