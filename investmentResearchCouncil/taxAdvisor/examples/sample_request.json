@@ -1,0 +1,81 @@
+{
+  "taxpayer": {
+    "tax_year": "2026-27",
+    "date_of_birth": "1992-06-15",
+    "residential_status": "resident",
+    "has_foreign_income": false,
+    "has_foreign_assets": false,
+    "has_business_or_professional_income": false
+  },
+  "income": {
+    "gross_salary": "1800000",
+    "basic_salary": "900000",
+    "dearness_allowance_for_retirement_benefits": "0",
+    "employer_nps_contribution": "50000",
+    "business_or_professional_income": "0",
+    "interest_income": "30000",
+    "dividend_income": "20000",
+    "other_regular_income": "0",
+    "exempt_income": "0"
+  },
+  "house_properties": [
+    {
+      "property_id": "home-1",
+      "kind": "self_occupied",
+      "ownership_share": "1",
+      "gross_annual_rent": "0",
+      "municipal_taxes_paid": "0",
+      "home_loan_interest": "180000"
+    }
+  ],
+  "capital_transactions": [
+    {
+      "transaction_id": "sale-1",
+      "fund_id": null,
+      "asset_name": "Example Indian equity fund",
+      "acquisition_date": "2024-04-15",
+      "sale_date": "2026-08-15",
+      "term": "long",
+      "tax_category": "equity_111a_112a",
+      "sale_consideration": "700000",
+      "cost_of_acquisition": "500000",
+      "transfer_expenses": "0",
+      "stt_paid": true,
+      "classification_basis": "User-confirmed equity-oriented fund with STT"
+    }
+  ],
+  "unrealised_positions": [
+    {
+      "position_id": "equity-gain-1",
+      "fund_id": null,
+      "asset_name": "Example long-term equity position",
+      "acquisition_date": "2024-01-10",
+      "expected_term_on_sale": "long",
+      "tax_category": "equity_111a_112a",
+      "amount_invested": "400000",
+      "current_value": "450000",
+      "stt_expected": true
+    },
+    {
+      "position_id": "equity-loss-1",
+      "fund_id": null,
+      "asset_name": "Example loss position",
+      "acquisition_date": "2026-04-10",
+      "expected_term_on_sale": "short",
+      "tax_category": "equity_111a_112a",
+      "amount_invested": "300000",
+      "current_value": "250000",
+      "stt_expected": true
+    }
+  ],
+  "brought_forward_losses": {
+    "short_term_capital_loss": "0",
+    "long_term_capital_loss": "0"
+  },
+  "tax_credits": {
+    "tds": "160000",
+    "tcs": "0",
+    "advance_tax": "0",
+    "self_assessment_tax": "0"
+  }
+}

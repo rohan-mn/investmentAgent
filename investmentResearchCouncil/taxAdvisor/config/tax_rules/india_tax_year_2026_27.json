@@ -1,0 +1,249 @@
+{
+  "rule_pack_id": "IN-TY-2026-27-NEW-REGIME-v1",
+  "jurisdiction": "IN",
+  "tax_year": "2026-27",
+  "regime": "new",
+  "effective_from": "2026-04-01",
+  "effective_to": "2027-03-31",
+  "currency": "INR",
+  "supported_taxpayer_types": [
+    "individual"
+  ],
+  "supported_residential_statuses": [
+    "resident",
+    "nri",
+    "rnor"
+  ],
+  "slabs": [
+    {
+      "from": "0",
+      "to": "400000",
+      "rate": "0"
+    },
+    {
+      "from": "400000",
+      "to": "800000",
+      "rate": "0.05"
+    },
+    {
+      "from": "800000",
+      "to": "1200000",
+      "rate": "0.10"
+    },
+    {
+      "from": "1200000",
+      "to": "1600000",
+      "rate": "0.15"
+    },
+    {
+      "from": "1600000",
+      "to": "2000000",
+      "rate": "0.20"
+    },
+    {
+      "from": "2000000",
+      "to": "2400000",
+      "rate": "0.25"
+    },
+    {
+      "from": "2400000",
+      "to": null,
+      "rate": "0.30"
+    }
+  ],
+  "standard_deduction_salary": "75000",
+  "employer_nps_limit_rate": "0.14",
+  "cess_rate": "0.04",
+  "surcharge": [
+    {
+      "over": "5000000",
+      "up_to": "10000000",
+      "rate": "0.10"
+    },
+    {
+      "over": "10000000",
+      "up_to": "20000000",
+      "rate": "0.15"
+    },
+    {
+      "over": "20000000",
+      "up_to": null,
+      "rate": "0.25"
+    }
+  ],
+  "special_income_surcharge_cap": "0.15",
+  "capital_gains": {
+    "equity_111a_112a": {
+      "short_term_rate": "0.20",
+      "long_term_rate": "0.125",
+      "long_term_annual_exemption": "125000"
+    },
+    "other_ltcg_12_5": {
+      "long_term_rate": "0.125"
+    },
+    "vda": {
+      "rate": "0.30",
+      "loss_setoff_allowed": false
+    }
+  },
+  "house_property": {
+    "let_out_standard_deduction_rate": "0.30",
+    "self_occupied_interest_deduction_new_regime": "0",
+    "inter_head_loss_setoff_new_regime": false
+  },
+  "review_thresholds": {
+    "surcharge_income": "5000000",
+    "foreign_income_or_assets": true,
+    "non_resident": true
+  },
+  "authoritative_sources": [
+    {
+      "source_id": "ITD-ITA2025-SECTION-202",
+      "title": "Income-tax Act, 2025, Section 202: New tax regime",
+      "url": "https://www.incometaxindia.gov.in/w/section-202-78",
+      "supports": [
+        "slabs",
+        "default_new_regime",
+        "restricted_deductions",
+        "house_property_loss_restriction"
+      ]
+    },
+    {
+      "source_id": "ITD-ITA2025-SECTION-19",
+      "title": "Income-tax Act, 2025, Section 19: salary deductions",
+      "url": "https://www.incometaxindia.gov.in/w/section-19-199",
+      "supports": [
+        "standard_deduction_75000"
+      ]
+    },
+    {
+      "source_id": "ITD-ITA2025-SECTION-124",
+      "title": "Income-tax Act, 2025, Section 124: pension-scheme contributions",
+      "url": "https://www.incometaxindia.gov.in/w/section-124-94",
+      "supports": [
+        "employer_nps_14_percent"
+      ]
+    },
+    {
+      "source_id": "ITD-ITA2025-SECTION-156",
+      "title": "Income-tax Act, 2025, Section 156: resident individual rebate",
+      "url": "https://www.incometaxindia.gov.in/w/section-156-88",
+      "supports": [
+        "resident_rebate",
+        "marginal_relief",
+        "special_rate_tax_exclusion"
+      ]
+    },
+    {
+      "source_id": "ITD-ITA2025-SECTION-22",
+      "title": "Income-tax Act, 2025, Section 22: house-property deductions",
+      "url": "https://www.incometaxindia.gov.in/w/section-22-211",
+      "supports": [
+        "house_property_standard_deduction",
+        "borrowed_capital_interest"
+      ]
+    },
+    {
+      "source_id": "ITD-FINANCE-ACT-2026-FIRST-SCHEDULE",
+      "title": "Finance Act 2026 First Schedule and special rates",
+      "url": "https://www.incometaxindia.gov.in/w/first-schedule-104",
+      "supports": [
+        "stcg_20",
+        "ltcg_12_5",
+        "ltcg_exemption_125000",
+        "surcharge",
+        "cess"
+      ]
+    },
+    {
+      "source_id": "ITD-ITR2-HOLDING-PERIODS",
+      "title": "Income Tax Department ITR-2 FAQs: capital-asset holding periods",
+      "url": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/itr-2/itr-2-faqs",
+      "supports": [
+        "foreign_equity_24_month_holding_period",
+        "indian_listed_equity_12_month_holding_period"
+      ]
+    },
+    {
+      "source_id": "ITD-ITR2-FOREIGN-SCHEDULES",
+      "title": "Income Tax Department ITR-2 user manual: Schedules FSI, TR and FA",
+      "url": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/file-itr-2-online/itr-2-UM",
+      "supports": [
+        "schedule_fsi",
+        "schedule_tr",
+        "schedule_fa",
+        "resident_foreign_reporting"
+      ]
+    },
+    {
+      "source_id": "ITD-FOREIGN-ASSET-GUIDE-2026",
+      "title": "Income Tax Department guide to Schedules FA, FSI and TR",
+      "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/Step%20by%20Step%20Guide%20FA%20FSI.pdf",
+      "supports": [
+        "itr_form_selection",
+        "foreign_asset_disclosure",
+        "foreign_tax_relief"
+      ]
+    },
+    {
+      "source_id": "RBI-LRS-FAQ",
+      "title": "Reserve Bank of India: Liberalised Remittance Scheme FAQs",
+      "url": "https://www.rbi.org.in/commonman/english/scripts/FAQs.aspx?Id=1834",
+      "supports": [
+        "resident_individual_lrs_limit",
+        "permissible_capital_account_remittances"
+      ]
+    },
+    {
+      "source_id": "RBI-FOREIGN-IMMOVABLE-PROPERTY-FAQ",
+      "title": "Reserve Bank of India: Purchase of immovable property outside India",
+      "url": "https://www.rbi.org.in/commonman/english/scripts/FAQs.aspx?Id=1855",
+      "supports": [
+        "resident_purchase_of_foreign_property_under_lrs",
+        "foreign_property_compliance_review"
+      ]
+    }
+  ],
+  "limitations": [
+    "This rule pack is an advisory-planning subset, not an income-tax return filing engine.",
+    "Surcharge calculations are flagged for professional review at total income above INR 50 lakh.",
+    "Instrument tax classification is effective-date sensitive and must be supplied by the tax profile registry or explicitly by the user.",
+    "Foreign tax credit is an estimate based on foreign tax entered, an optional treaty cap and the incremental Indian tax attributable; it is not a country-by-country return-filing engine.",
+    "The service flags Schedules FA, FSI and TR and Form 67 but does not populate every disclosure field.",
+    "Foreign-currency amounts must be supplied in INR with documented conversion evidence; historical SBI TT buying rates are not fetched automatically."
+  ],
+  "resident_rebate": {
+    "resident_only": true,
+    "total_income_limit": "1200000",
+    "maximum_rebate": "60000",
+    "special_rate_tax_excluded": true,
+    "marginal_relief": true
+  },
+  "foreign_investments": {
+    "foreign_equity_long_term_after_days": "730",
+    "foreign_equity_short_term_rate": "slab",
+    "foreign_equity_long_term_rate": "0.125",
+    "indian_equity_112a_exemption_applies": false,
+    "foreign_ordinary_income_rate": "slab",
+    "foreign_tax_credit_method": "lower_of_eligible_foreign_tax_and_estimated_indian_tax_attributable"
+  },
+  "strategy_scenarios": {
+    "status": "illustrative_assumptions_not_live_market_data",
+    "supported_property_jurisdictions": [
+      "IN",
+      "AE",
+      "SG"
+    ],
+    "calculations": [
+      "emi",
+      "annual_debt_service",
+      "noi",
+      "cash_flow",
+      "dscr",
+      "cash_on_cash",
+      "first_year_interest",
+      "india_side_tax_delta"
+    ],
+    "foreign_scope": "India-side tax estimate only; local tax, buyer eligibility and transaction costs require external review."
+  }
+}

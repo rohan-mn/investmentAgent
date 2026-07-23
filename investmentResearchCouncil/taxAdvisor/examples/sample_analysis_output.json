@@ -1,0 +1,270 @@
+{
+  "calculation": {
+    "calculation_id": "tax-f5eb3907d8fe879e",
+    "rule_pack_id": "IN-TY-2026-27-NEW-REGIME-v1",
+    "tax_year": "2026-27",
+    "currency": "INR",
+    "taxable_salary": "1675000.00",
+    "eligible_employer_nps_deduction": "50000.00",
+    "house_property_income": "0.00",
+    "disallowed_house_property_loss": "180000.00",
+    "other_regular_income": "50000.00",
+    "capital_gains": {
+      "realised_gains_before_setoff": {
+        "regular_stcg": "0",
+        "equity_stcg_20": "0",
+        "equity_ltcg_12_5": "200000",
+        "other_ltcg_12_5": "0",
+        "vda_30": "0"
+      },
+      "current_year_losses": {
+        "short_term_capital_loss": "0",
+        "long_term_capital_loss": "0",
+        "vda_loss_disallowed": "0"
+      },
+      "losses_used": {
+        "long_term_capital_loss": "0",
+        "short_term_capital_loss": "0"
+      },
+      "taxable_gains_after_setoff": {
+        "regular_stcg": "0",
+        "equity_stcg_20": "0",
+        "equity_ltcg_12_5": "75000",
+        "other_ltcg_12_5": "0",
+        "vda_30": "0"
+      },
+      "losses_carried_forward": {
+        "short_term_capital_loss": "0",
+        "long_term_capital_loss": "0"
+      },
+      "equity_ltcg_exemption_used": "125000",
+      "transaction_results": [
+        {
+          "transaction_id": "sale-1",
+          "fund_id": null,
+          "asset_name": "Example Indian equity fund",
+          "tax_category": "equity_111a_112a",
+          "term": "long",
+          "gain_or_loss": "200000",
+          "bucket": "equity_ltcg_12_5",
+          "classification_basis": "User-confirmed equity-oriented fund with STT"
+        }
+      ]
+    },
+    "regular_taxable_income": "1725000.00",
+    "special_rate_taxable_income": "75000.00",
+    "total_income": "1800000.00",
+    "slab_tax_before_rebate": "145000.00",
+    "resident_rebate": "0.00",
+    "resident_rebate_marginal_relief": "0.00",
+    "special_rate_tax": "9375.00",
+    "tax_before_surcharge_and_cess": "154375.00",
+    "surcharge": "0.00",
+    "cess": "6175.00",
+    "total_tax_liability": "160550.00",
+    "tax_credits": "160000.00",
+    "net_tax_payable": "550.00",
+    "refund_due": "0.00",
+    "line_items": [
+      {
+        "line_id": "salary-standard-deduction",
+        "label": "Salary standard deduction",
+        "amount": "75000.00",
+        "formula": "min(gross salary, INR 75,000)",
+        "rule_ids": [
+          "IN-TY2026-27-STANDARD-DEDUCTION-75000"
+        ]
+      },
+      {
+        "line_id": "salary-employer-nps",
+        "label": "Eligible employer NPS deduction",
+        "amount": "50000.00",
+        "formula": "min(employer contribution, 14% \u00d7 (basic salary + eligible DA))",
+        "rule_ids": [
+          "IN-TY2026-27-SECTION-124-EMPLOYER-NPS-14PCT"
+        ]
+      },
+      {
+        "line_id": "taxable-salary",
+        "label": "Taxable salary",
+        "amount": "1675000.00",
+        "formula": "gross salary \u2212 standard deduction \u2212 eligible employer NPS deduction",
+        "rule_ids": [
+          "IN-TY2026-27-SALARY"
+        ]
+      },
+      {
+        "line_id": "house-property-income",
+        "label": "Taxable house-property income",
+        "amount": "0.00",
+        "formula": "sum of non-negative let-out property income after 30% deduction and interest",
+        "rule_ids": [
+          "IN-TY2026-27-HOUSE-PROPERTY-NEW-REGIME"
+        ]
+      },
+      {
+        "line_id": "regular-taxable-income",
+        "label": "Regular-rate taxable income",
+        "amount": "1725000.00",
+        "formula": "taxable salary + house property + other regular income + slab-rate gains",
+        "rule_ids": [
+          "IN-TY2026-27-NEW-SLABS"
+        ]
+      },
+      {
+        "line_id": "slab-tax",
+        "label": "Slab tax before rebate",
+        "amount": "145000.00",
+        "formula": "progressive new-regime slab calculation",
+        "rule_ids": [
+          "IN-TY2026-27-NEW-SLABS"
+        ]
+      },
+      {
+        "line_id": "rebate-87a",
+        "label": "Section 156 rebate",
+        "amount": "0.00",
+        "formula": "resident rebate on normal-rate tax, subject to total-income limit",
+        "rule_ids": [
+          "IN-TY2026-27-SECTION-156"
+        ]
+      },
+      {
+        "line_id": "marginal-relief-87a",
+        "label": "Section 156 marginal relief",
+        "amount": "0.00",
+        "formula": "normal-rate tax limited by income exceeding INR 12 lakh",
+        "rule_ids": [
+          "IN-TY2026-27-SECTION-156-MARGINAL-RELIEF"
+        ]
+      },
+      {
+        "line_id": "special-rate-tax",
+        "label": "Special-rate tax",
+        "amount": "9375.00",
+        "formula": "20% equity STCG + 12.5% taxable LTCG + 30% VDA income",
+        "rule_ids": [
+          "IN-TY2026-27-SPECIAL-RATES"
+        ]
+      },
+      {
+        "line_id": "surcharge",
+        "label": "Surcharge",
+        "amount": "0.00",
+        "formula": "headline surcharge by total-income band; special-rate portion capped at 15%",
+        "rule_ids": [
+          "IN-TY2026-27-SURCHARGE"
+        ]
+      },
+      {
+        "line_id": "cess",
+        "label": "Health and education cess",
+        "amount": "6175.00",
+        "formula": "4% \u00d7 (income tax + surcharge)",
+        "rule_ids": [
+          "IN-TY2026-27-CESS-4PCT"
+        ]
+      },
+      {
+        "line_id": "total-tax-liability",
+        "label": "Rounded total tax liability",
+        "amount": "160550.00",
+        "formula": "income tax + surcharge + cess, rounded to nearest INR 10",
+        "rule_ids": [
+          "IN-TY2026-27-FINAL-ROUNDING"
+        ]
+      }
+    ],
+    "warnings": [
+      "Self-occupied home-loan interest of INR 180000.00 for home-1 was not deducted under the selected new regime."
+    ],
+    "professional_review_required": false,
+    "rule_source_ids": [
+      "ITD-ITA2025-SECTION-202",
+      "ITD-ITA2025-SECTION-19",
+      "ITD-ITA2025-SECTION-124",
+      "ITD-ITA2025-SECTION-156",
+      "ITD-ITA2025-SECTION-22",
+      "ITD-FINANCE-ACT-2026-FIRST-SCHEDULE"
+    ]
+  },
+  "opportunities": [
+    {
+      "opportunity_id": "opp-employer-nps-section-124",
+      "opportunity_type": "employer_nps_section_124",
+      "title": "Use remaining employer NPS Section 124 capacity",
+      "action": "Ask the employer whether existing CTC can be reallocated to an eligible employer NPS contribution without increasing total compensation.",
+      "current_year_tax_delta": "15810.00",
+      "estimated_future_tax_delta": "0",
+      "amount_required_or_reallocated": "76000.00",
+      "calculations": [
+        "Eligible cap = 14% \u00d7 INR 900000.00 = INR 126000.00.",
+        "Unused eligible contribution = INR 76000.00.",
+        "Baseline tax = INR 160550.00; scenario tax = INR 144740.00.",
+        "Deterministic current-year tax reduction = INR 15810.00."
+      ],
+      "assumptions": [
+        "The contribution is made by the employer and qualifies under the applicable employer-NPS rule.",
+        "The scenario keeps gross salary/CTC constant and changes only the eligible employer contribution component."
+      ],
+      "caveats": [
+        "NPS money is retirement-oriented and has withdrawal and liquidity constraints.",
+        "Payroll structure and employer policy must permit the reallocation."
+      ],
+      "rule_ids": [
+        "IN-TY2026-27-SECTION-124-EMPLOYER-NPS-14PCT"
+      ],
+      "professional_review_required": false
+    },
+    {
+      "opportunity_id": "opp-tax-loss-harvest-equity-loss-1",
+      "opportunity_type": "tax_loss_harvest",
+      "title": "Review loss harvesting for Example loss position",
+      "action": "Consider realising the loss only if selling or replacing the position also makes investment sense; do not trade solely because a tax saving is displayed.",
+      "current_year_tax_delta": "6500.00",
+      "estimated_future_tax_delta": "0",
+      "amount_required_or_reallocated": "0",
+      "calculations": [
+        "Unrealised loss modelled = INR 50000.00.",
+        "Baseline tax = INR 160550.00; scenario tax = INR 154050.00.",
+        "Current-year tax reduction = INR 6500.00.",
+        "Additional modelled loss carried forward = INR 0.00."
+      ],
+      "assumptions": [
+        "The position is sold at the entered current value before the tax-year end.",
+        "The supplied tax category, holding term and STT status are correct."
+      ],
+      "caveats": [
+        "A carried-forward loss has value only if future eligible gains arise and filing conditions are met.",
+        "Transaction costs, exit loads, market exposure and replacement-asset differences are not included."
+      ],
+      "rule_ids": [
+        "IN-TY2026-27-CAPITAL-LOSS-SETOFF"
+      ],
+      "professional_review_required": true
+    },
+    {
+      "opportunity_id": "opp-no-self-occupied-home-loan-deduction",
+      "opportunity_type": "self_occupied_home_loan_new_regime",
+      "title": "Do not take a self-occupied home loan solely for new-regime tax savings",
+      "action": "Evaluate the home loan on housing need, financing cost and property economics; this engine assigns no new-regime deduction to the entered self-occupied interest.",
+      "current_year_tax_delta": "0",
+      "estimated_future_tax_delta": "0",
+      "amount_required_or_reallocated": "0",
+      "calculations": [
+        "Entered self-occupied interest = INR 180000.00.",
+        "Tax deduction modelled = INR 0; disallowed house-property amount = INR 180000.00."
+      ],
+      "assumptions": [
+        "The property is correctly classified as self-occupied and the new regime is used."
+      ],
+      "caveats": [
+        "Let-out property treatment and old-regime comparisons are different and are not implied by this warning."
+      ],
+      "rule_ids": [
+        "IN-TY2026-27-SELF-OCCUPIED-INTEREST-NOT-ALLOWED"
+      ],
+      "professional_review_required": false
+    }
+  ]
+}

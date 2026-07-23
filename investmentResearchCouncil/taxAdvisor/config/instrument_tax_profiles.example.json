@@ -1,0 +1,15 @@
+{
+  "registry_version": "example",
+  "profiles": {
+    "example-indian-equity-fund": [
+      {
+        "effective_from": "2026-04-01",
+        "effective_to": null,
+        "tax_category": "equity_111a_112a",
+        "requires_stt": true,
+        "reviewed_by": "REPLACE_WITH_REVIEWER",
+        "source_note": "Replace this example with reviewed registry classifications."
+      }
+    ]
+  }
+}

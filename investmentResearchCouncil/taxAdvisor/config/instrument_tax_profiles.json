@@ -1,0 +1,5 @@
+{
+  "registry_version": "1",
+  "description": "Map investmentAgent fund IDs to effective-dated Indian tax categories. Deliberately empty until each registry instrument is legally classified and reviewed.",
+  "profiles": {}
+}

@@ -1,0 +1,81 @@
+{
+  "taxpayer": {
+    "tax_year": "2026-27",
+    "date_of_birth": "1992-06-15",
+    "residential_status": "resident",
+    "has_foreign_income": true,
+    "has_foreign_assets": true,
+    "has_business_or_professional_income": false
+  },
+  "income": {
+    "gross_salary": "2475000",
+    "basic_salary": "1200000",
+    "dearness_allowance_for_retirement_benefits": "0",
+    "employer_nps_contribution": "60000",
+    "business_or_professional_income": "0",
+    "interest_income": "25000",
+    "dividend_income": "15000",
+    "other_regular_income": "0",
+    "exempt_income": "0"
+  },
+  "foreign_income": [
+    {
+      "income_id": "us-dividends-2026",
+      "asset_name": "US brokerage dividends",
+      "country_code": "US",
+      "income_type": "dividend",
+      "gross_income_inr": "100000",
+      "foreign_tax_paid_inr": "15000",
+      "treaty_credit_cap_inr": null,
+      "native_currency": "USD",
+      "conversion_note": "INR amounts translated lot-by-lot using documented SBI TT buying rates.",
+      "tax_disputed": false
+    }
+  ],
+  "house_properties": [],
+  "capital_transactions": [
+    {
+      "transaction_id": "us-stock-sale-1",
+      "fund_id": null,
+      "asset_name": "US listed stock",
+      "acquisition_date": "2024-01-01",
+      "sale_date": "2026-08-01",
+      "term": null,
+      "tax_category": "foreign_equity",
+      "sale_consideration": "1100000",
+      "cost_of_acquisition": "1000000",
+      "transfer_expenses": "0",
+      "stt_paid": false,
+      "classification_basis": "Foreign listed share; holding term derived by the engine.",
+      "country_code": "US",
+      "native_currency": "USD",
+      "conversion_note": "Purchase and sale values translated separately to INR using documented SBI TT buying rates."
+    }
+  ],
+  "unrealised_positions": [
+    {
+      "position_id": "us-holding-1",
+      "fund_id": null,
+      "asset_name": "Current US stock holding",
+      "acquisition_date": "2025-10-01",
+      "expected_term_on_sale": null,
+      "tax_category": "foreign_equity",
+      "amount_invested": "500000",
+      "current_value": "575000",
+      "stt_expected": false,
+      "country_code": "US",
+      "native_currency": "USD"
+    }
+  ],
+  "brought_forward_losses": {
+    "short_term_capital_loss": "0",
+    "long_term_capital_loss": "0"
+  },
+  "tax_credits": {
+    "tds": "250000",
+    "tcs": "0",
+    "advance_tax": "0",
+    "self_assessment_tax": "0",
+    "claim_estimated_foreign_tax_credit": true
+  }
+}
